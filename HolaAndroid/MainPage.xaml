@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HolaAndroid.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="cal.png"
+                HeightRequest="190"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a submarine number ten" />
+
+            <Label
+                Text="Calculadora"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" FontFamily="Comic Sans MS" />
+
+            <Entry
+                x:Name="Numero1"
+                Placeholder="Ingrese el primer número"
+                Keyboard="Numeric" 
+                FontSize="18"
+                HorizontalOptions="Fill" />
+
+            <Entry
+                x:Name="Numero2"
+                Placeholder="Ingrese el segundo número"
+                Keyboard="Numeric"
+                FontSize="18"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="btnCalcular"
+                Text="Calcular" 
+                Clicked="OnCalcularClick"
+                HorizontalOptions="Fill" />
+
+            <Label
+                x:Name="ResultadoLabel"
+                Text="Resultado"
+                FontSize="18"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
